@@ -1,0 +1,1 @@
+select customerid from sleekmart_oms.l1_landing.customers;
